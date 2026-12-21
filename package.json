@@ -11,6 +11,11 @@
   "categories": [
     "Themes"
   ],
+  "scripts": {
+    "build": "node scripts/build-themes.mjs",
+    "check": "node scripts/build-themes.mjs --check",
+    "vscode:prepublish": "npm run build"
+  },
   "files": [
     "LICENSE",
     "themes/"

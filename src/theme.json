@@ -1,0 +1,409 @@
+{
+  "semanticHighlighting": true,
+  "colors": {
+    "activityBar.activeBorder": "$focus",
+    "activityBar.background": "$surfaceBackground",
+    "activityBar.border": "$border",
+    "activityBar.foreground": "$foreground",
+    "activityBar.inactiveForeground": "$mutedForeground",
+    "activityBarBadge.background": "$controlBackground",
+    "activityBarBadge.foreground": "$controlForeground",
+    "badge.background": "$controlBackground",
+    "badge.foreground": "$controlForeground",
+    "breadcrumb.background": "$surfaceBackground",
+    "breadcrumb.focusForeground": "$foreground",
+    "breadcrumb.foreground": "$mutedForeground",
+    "button.background": "$controlBackground",
+    "button.foreground": "$controlForeground",
+    "button.hoverBackground": "$controlHover",
+    "descriptionForeground": "$mutedForeground",
+    "diffEditor.insertedTextBackground": "$diffAdded/26",
+    "diffEditor.removedTextBackground": "$diffRemoved/26",
+    "dropdown.background": "$surfaceBackground",
+    "dropdown.foreground": "$foreground",
+    "editor.background": "$editorBackground",
+    "editor.foreground": "$foreground",
+    "editor.inactiveSelectionBackground": "$selection/80",
+    "editor.lineHighlightBackground": "$lineHighlight",
+    "editor.selectionBackground": "$selection",
+    "editorCursor.foreground": "$focus",
+    "editorError.foreground": "$error",
+    "editorGroup.border": "$border",
+    "editorGroup.emptyBackground": "$editorBackground",
+    "editorGroupHeader.noTabsBackground": "$surfaceBackground",
+    "editorGroupHeader.tabsBackground": "$surfaceBackground",
+    "editorGroupHeader.tabsBorder": "$border",
+    "editorGutter.addedBackground": "$diffAdded",
+    "editorGutter.background": "$editorBackground",
+    "editorGutter.deletedBackground": "$diffRemoved",
+    "editorGutter.modifiedBackground": "$diffModified",
+    "editorHoverWidget.background": "$raisedBackground",
+    "editorHoverWidget.foreground": "$foreground",
+    "editorInfo.foreground": "$info",
+    "editorLineNumber.foreground": "$mutedForeground",
+    "editorLink.activeForeground": "$linkActive",
+    "editorSuggestWidget.background": "$raisedBackground",
+    "editorSuggestWidget.foreground": "$foreground",
+    "editorWarning.foreground": "$warning",
+    "editorWidget.background": "$raisedBackground",
+    "editorWidget.border": "$border",
+    "errorForeground": "$error",
+    "focusBorder": "$focus",
+    "foreground": "$foreground",
+    "gitDecoration.addedResourceForeground": "$diffAdded",
+    "gitDecoration.deletedResourceForeground": "$diffRemoved",
+    "gitDecoration.modifiedResourceForeground": "$diffModified",
+    "input.background": "$surfaceBackground",
+    "input.border": "$border",
+    "input.foreground": "$foreground",
+    "input.placeholderForeground": "$mutedForeground",
+    "list.activeSelectionBackground": "$selection",
+    "list.errorForeground": "$error",
+    "list.hoverBackground": "$activeSurface",
+    "list.inactiveSelectionBackground": "$selection",
+    "list.warningForeground": "$warning",
+    "menu.background": "$surfaceBackground",
+    "menu.foreground": "$foreground",
+    "notifications.background": "$surfaceBackground",
+    "notifications.foreground": "$foreground",
+    "panel.background": "$surfaceBackground",
+    "panel.border": "$border",
+    "panelTitle.activeForeground": "$foreground",
+    "panelTitle.inactiveForeground": "$mutedForeground",
+    "peekViewEditor.background": "$editorBackground",
+    "peekViewResult.background": "$surfaceBackground",
+    "progressBar.background": "$controlBackground",
+    "quickInput.background": "$surfaceBackground",
+    "quickInput.foreground": "$foreground",
+    "sideBar.background": "$surfaceBackground",
+    "sideBar.border": "$border",
+    "sideBar.foreground": "$foreground",
+    "sideBarSectionHeader.background": "$activeSurface",
+    "sideBarSectionHeader.border": "$border",
+    "sideBarTitle.foreground": "$foreground",
+    "statusBar.background": "$surfaceBackground",
+    "statusBar.border": "$border",
+    "statusBar.debuggingBackground": "$surfaceBackground",
+    "statusBar.debuggingForeground": "$foreground",
+    "statusBar.foreground": "$foreground",
+    "statusBar.noFolderBackground": "$surfaceBackground",
+    "statusBar.noFolderForeground": "$foreground",
+    "tab.activeBackground": "$raisedBackground",
+    "tab.activeBorderTop": "$focus",
+    "tab.activeForeground": "$foreground",
+    "tab.border": "$border",
+    "tab.inactiveBackground": "$surfaceBackground",
+    "tab.inactiveForeground": "$mutedForeground",
+    "terminal.ansiBlack": "$terminalBlack",
+    "terminal.ansiBlue": "$terminalBlue",
+    "terminal.ansiBrightBlack": "$terminalBrightBlack",
+    "terminal.ansiBrightBlue": "$terminalBrightBlue",
+    "terminal.ansiBrightCyan": "$terminalBrightCyan",
+    "terminal.ansiBrightGreen": "$terminalBrightGreen",
+    "terminal.ansiBrightMagenta": "$terminalBrightMagenta",
+    "terminal.ansiBrightRed": "$terminalBrightRed",
+    "terminal.ansiBrightWhite": "$terminalBrightWhite",
+    "terminal.ansiBrightYellow": "$terminalBrightYellow",
+    "terminal.ansiCyan": "$terminalCyan",
+    "terminal.ansiGreen": "$terminalGreen",
+    "terminal.ansiMagenta": "$terminalMagenta",
+    "terminal.ansiRed": "$terminalRed",
+    "terminal.ansiWhite": "$terminalWhite",
+    "terminal.ansiYellow": "$terminalYellow",
+    "terminal.background": "$surfaceBackground",
+    "terminal.foreground": "$foreground",
+    "testing.iconPassed": "$success",
+    "textBlockQuote.border": "$focus",
+    "textCodeBlock.background": "$raisedBackground",
+    "textLink.activeForeground": "$linkActive",
+    "textLink.foreground": "$link",
+    "textPreformat.foreground": "$mutedForeground",
+    "titleBar.activeBackground": "$surfaceBackground",
+    "titleBar.activeForeground": "$foreground",
+    "titleBar.border": "$border",
+    "titleBar.inactiveBackground": "$surfaceBackground",
+    "titleBar.inactiveForeground": "$mutedForeground"
+  },
+  "tokenColors": [
+    {
+      "name": "Comments",
+      "scope": [
+        "comment",
+        "punctuation.definition.comment"
+      ],
+      "settings": {
+        "foreground": "$syntaxComment"
+      }
+    },
+    {
+      "name": "Keywords",
+      "scope": [
+        "keyword",
+        "storage.type",
+        "storage.modifier"
+      ],
+      "settings": {
+        "foreground": "$syntaxKeyword"
+      }
+    },
+    {
+      "name": "Operators",
+      "scope": [
+        "keyword.operator"
+      ],
+      "settings": {
+        "foreground": "$syntaxOperator"
+      }
+    },
+    {
+      "name": "Strings",
+      "scope": [
+        "string"
+      ],
+      "settings": {
+        "foreground": "$syntaxString"
+      }
+    },
+    {
+      "name": "Numbers",
+      "scope": [
+        "constant.numeric"
+      ],
+      "settings": {
+        "foreground": "$syntaxNumber"
+      }
+    },
+    {
+      "name": "Constants",
+      "scope": [
+        "constant.language",
+        "entity.name.constant",
+        "variable.other.constant"
+      ],
+      "settings": {
+        "foreground": "$syntaxConstant"
+      }
+    },
+    {
+      "name": "Escapes",
+      "scope": [
+        "constant.character.escape",
+        "constant.regexp"
+      ],
+      "settings": {
+        "foreground": "$syntaxEscape"
+      }
+    },
+    {
+      "name": "Types",
+      "scope": [
+        "entity.name.type",
+        "entity.name.class",
+        "support.type",
+        "support.class"
+      ],
+      "settings": {
+        "foreground": "$syntaxType"
+      }
+    },
+    {
+      "name": "Functions",
+      "scope": [
+        "entity.name.function",
+        "support.function",
+        "variable.function"
+      ],
+      "settings": {
+        "foreground": "$syntaxFunction"
+      }
+    },
+    {
+      "name": "Variables",
+      "scope": [
+        "variable",
+        "variable.parameter"
+      ],
+      "settings": {
+        "foreground": "$syntaxVariable"
+      }
+    },
+    {
+      "name": "Tags",
+      "scope": [
+        "entity.name.tag",
+        "support.class.component"
+      ],
+      "settings": {
+        "foreground": "$syntaxTag"
+      }
+    },
+    {
+      "name": "Properties",
+      "scope": [
+        "variable.other.property",
+        "support.type.property-name",
+        "support.type.vendored.property-name",
+        "support.type.property-name.json",
+        "entity.other.attribute-name"
+      ],
+      "settings": {
+        "foreground": "$syntaxProperty"
+      }
+    },
+    {
+      "name": "Invalid text",
+      "scope": [
+        "invalid.illegal"
+      ],
+      "settings": {
+        "foreground": "$error",
+        "fontStyle": "underline"
+      }
+    },
+    {
+      "name": "Markup heading",
+      "scope": [
+        "markup.heading"
+      ],
+      "settings": {
+        "foreground": "$markdownHeading",
+        "fontStyle": "bold"
+      }
+    },
+    {
+      "name": "Markup quote",
+      "scope": [
+        "markup.quote"
+      ],
+      "settings": {
+        "foreground": "$markdownQuote"
+      }
+    },
+    {
+      "name": "Markup code",
+      "scope": [
+        "markup.inline.raw.string.markdown"
+      ],
+      "settings": {
+        "foreground": "$markdownCode"
+      }
+    },
+    {
+      "name": "Markup emphasis",
+      "scope": [
+        "markup.italic"
+      ],
+      "settings": {
+        "fontStyle": "italic"
+      }
+    },
+    {
+      "name": "Markup strong emphasis",
+      "scope": [
+        "markup.bold"
+      ],
+      "settings": {
+        "fontStyle": "bold"
+      }
+    },
+    {
+      "name": "Markup strikethrough",
+      "scope": [
+        "markup.strikethrough"
+      ],
+      "settings": {
+        "fontStyle": "strikethrough"
+      }
+    },
+    {
+      "name": "Markdown link text",
+      "scope": [
+        "string.other.link.title.markdown"
+      ],
+      "settings": {
+        "foreground": "$markdownLink",
+        "fontStyle": "underline"
+      }
+    },
+    {
+      "name": "Markdown link destinations and references",
+      "scope": [
+        "markup.underline.link.markdown",
+        "constant.other.reference.link.markdown"
+      ],
+      "settings": {
+        "foreground": "$markdownLinkTarget",
+        "fontStyle": "underline"
+      }
+    },
+    {
+      "name": "Markdown link titles",
+      "scope": [
+        "string.other.link.description.title.markdown"
+      ],
+      "settings": {
+        "foreground": "$markdownLinkTitle"
+      }
+    },
+    {
+      "name": "Markdown markers",
+      "scope": [
+        "punctuation.definition.link.markdown",
+        "punctuation.definition.link.title.begin.markdown",
+        "punctuation.definition.link.title.end.markdown",
+        "punctuation.definition.metadata.markdown",
+        "punctuation.definition.constant.markdown",
+        "punctuation.definition.constant.begin.markdown",
+        "punctuation.definition.constant.end.markdown",
+        "punctuation.separator.key-value.markdown",
+        "punctuation.definition.quote.markdown",
+        "punctuation.definition.list"
+      ],
+      "settings": {
+        "foreground": "$markdownMarker"
+      }
+    },
+    {
+      "name": "Diff additions",
+      "scope": [
+        "markup.inserted"
+      ],
+      "settings": {
+        "foreground": "$diffAdded"
+      }
+    },
+    {
+      "name": "Diff removals",
+      "scope": [
+        "markup.deleted"
+      ],
+      "settings": {
+        "foreground": "$diffRemoved"
+      }
+    },
+    {
+      "name": "Diff changes",
+      "scope": [
+        "markup.changed"
+      ],
+      "settings": {
+        "foreground": "$diffModified"
+      }
+    }
+  ],
+  "semanticTokenColors": {
+    "comment": "$syntaxComment",
+    "keyword": "$syntaxKeyword",
+    "operator": "$syntaxOperator",
+    "string": "$syntaxString",
+    "number": "$syntaxNumber",
+    "type": "$syntaxType",
+    "typeParameter": "$syntaxType",
+    "function": "$syntaxFunction",
+    "method": "$syntaxFunction",
+    "variable.readonly": "$syntaxConstant",
+    "parameter": "$syntaxVariable",
+    "property": "$syntaxProperty",
+    "enumMember": "$syntaxConstant"
+  }
+}
