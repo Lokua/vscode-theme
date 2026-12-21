@@ -1,0 +1,36 @@
+{
+  "name": "vscode-theme",
+  "displayName": "Lokua Themes",
+  "description": "Lokua Light and Lokua Dark color themes for Visual Studio Code.",
+  "version": "0.1.0",
+  "publisher": "lokua",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.77.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "files": [
+    "LICENSE",
+    "themes/"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Lokua/vscode-theme.git"
+  },
+  "contributes": {
+    "themes": [
+      {
+        "label": "Lokua Light",
+        "uiTheme": "vs",
+        "path": "./themes/lokua-light-color-theme.json"
+      },
+      {
+        "label": "Lokua Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/lokua-dark-color-theme.json"
+      }
+    ]
+  }
+}
