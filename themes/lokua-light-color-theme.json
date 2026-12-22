@@ -29,6 +29,12 @@
     "editor.inactiveSelectionBackground": "#e1eeed80",
     "editor.lineHighlightBackground": "#eeeeee",
     "editor.selectionBackground": "#e1eeed",
+    "editorBracketPairGuide.activeBackground1": "#57616e40",
+    "editorBracketPairGuide.activeBackground2": "#57616e40",
+    "editorBracketPairGuide.activeBackground3": "#57616e40",
+    "editorBracketPairGuide.background1": "#57616e26",
+    "editorBracketPairGuide.background2": "#57616e26",
+    "editorBracketPairGuide.background3": "#57616e26",
     "editorCursor.foreground": "#0d7579",
     "editorError.foreground": "#b31d28",
     "editorGroup.border": "#d9e0e6",
@@ -42,6 +48,10 @@
     "editorGutter.modifiedBackground": "#0c60a5",
     "editorHoverWidget.background": "#fafbfc",
     "editorHoverWidget.foreground": "#24292e",
+    "editorIndentGuide.activeBackground": "#57616e30",
+    "editorIndentGuide.activeBackground1": "#57616e30",
+    "editorIndentGuide.background": "#57616e21",
+    "editorIndentGuide.background1": "#57616e21",
     "editorInfo.foreground": "#0c60a5",
     "editorLineNumber.foreground": "#57616e",
     "editorLink.activeForeground": "#032f62",
@@ -135,7 +145,7 @@
         "punctuation.definition.comment"
       ],
       "settings": {
-        "foreground": "#57616e"
+        "foreground": "#616b78"
       }
     },
     {
@@ -164,7 +174,7 @@
         "string"
       ],
       "settings": {
-        "foreground": "#32643b"
+        "foreground": "#7c6e52"
       }
     },
     {
@@ -395,10 +405,10 @@
     }
   ],
   "semanticTokenColors": {
-    "comment": "#57616e",
+    "comment": "#616b78",
     "keyword": "#0d7579",
     "operator": "#475568",
-    "string": "#32643b",
+    "string": "#7c6e52",
     "number": "#774da3",
     "type": "#0e6575",
     "typeParameter": "#0e6575",
