@@ -66,14 +66,21 @@
     "gitDecoration.addedResourceForeground": "#237446",
     "gitDecoration.deletedResourceForeground": "#b31d28",
     "gitDecoration.modifiedResourceForeground": "#0c60a5",
+    "gitDecoration.renamedResourceForeground": "#007100",
+    "gitDecoration.untrackedResourceForeground": "#007100",
     "input.background": "#ffffff",
     "input.border": "#d9e0e6",
     "input.foreground": "#24292e",
     "input.placeholderForeground": "#57616e",
     "list.activeSelectionBackground": "#e1eeed",
+    "list.activeSelectionForeground": "#24292e",
+    "list.activeSelectionIconForeground": "#24292e",
     "list.errorForeground": "#b31d28",
+    "list.focusForeground": "#24292e",
+    "list.highlightForeground": "#0c60a5",
     "list.hoverBackground": "#f1f4f6",
     "list.inactiveSelectionBackground": "#e1eeed",
+    "list.inactiveSelectionForeground": "#24292e",
     "list.warningForeground": "#8a5408",
     "menu.background": "#ffffff",
     "menu.foreground": "#24292e",
@@ -88,6 +95,9 @@
     "progressBar.background": "#0d6870",
     "quickInput.background": "#ffffff",
     "quickInput.foreground": "#24292e",
+    "quickInputList.focusBackground": "#e1eeed",
+    "quickInputList.focusForeground": "#24292e",
+    "quickInputList.focusIconForeground": "#24292e",
     "sideBar.background": "#ffffff",
     "sideBar.border": "#d9e0e6",
     "sideBar.foreground": "#24292e",
@@ -227,7 +237,7 @@
         "variable.function"
       ],
       "settings": {
-        "foreground": "#59418c"
+        "foreground": "#3d6388"
       }
     },
     {
@@ -412,8 +422,8 @@
     "number": "#774da3",
     "type": "#0e6575",
     "typeParameter": "#0e6575",
-    "function": "#59418c",
-    "method": "#59418c",
+    "function": "#3d6388",
+    "method": "#3d6388",
     "variable.readonly": "#0c60a5",
     "parameter": "#24292e",
     "property": "#305479",
